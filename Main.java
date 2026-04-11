@@ -1,3 +1,4 @@
+// Interface para a estratégia de cálculo de frete
 interface EntregaStrategy {
     double calcular(double valor);
 }
@@ -31,7 +32,7 @@ class ValorEconomica
         }
     }
 
-
+// Classe Pedido que utiliza a estratégia de entrega para calcular o total do pedido, incluindo o valor do frete
 class Pedido {
     private EntregaStrategy strategy;
     
@@ -45,7 +46,7 @@ class Pedido {
     return valor + frete;
    }
 }
-
+// Classe principal para testar as estratégias de entrega
 public class Main{
     public static void main(String[] args){
         EntregaStrategy estrategia =
